@@ -1,0 +1,494 @@
+/* KOKOGARAGE Custom Styles */
+
+:root {
+    --primary-color: #0d6efd;
+    --secondary-color: #6c757d;
+    --success-color: #198754;
+    --danger-color: #dc3545;
+    --warning-color: #ffc107;
+    --info-color: #0dcaf0;
+
+    /* Light theme colors */
+    --bg-color: #ffffff;
+    --text-color: #212529;
+    --card-bg: #ffffff;
+    --navbar-bg: #0d6efd;
+    --border-color: #dee2e6;
+    --input-bg: #ffffff;
+    --muted-text: #6c757d;
+    --shadow: rgba(0, 0, 0, 0.075);
+    --hero-bg: linear-gradient(135deg, var(--primary-color) 0%, #0056b3 100%);
+}
+
+/* Dark theme colors */
+[data-theme="dark"] {
+    --bg-color: #121212;
+    --text-color: #ffffff;
+    --card-bg: #1e1e1e;
+    --navbar-bg: #1a1a1a;
+    --border-color: #333333;
+    --input-bg: #2a2a2a;
+    --muted-text: #b0b0b0;
+    --shadow: rgba(0, 0, 0, 0.3);
+    --hero-bg: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+}
+
+/* Global Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Navigation */
+.navbar {
+    background-color: var(--navbar-bg) !important;
+    transition: background-color 0.3s ease;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.navbar-nav .nav-link {
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+}
+
+/* Hero Section */
+.hero-section {
+    background: var(--hero-bg);
+    min-height: 400px;
+    color: white !important;
+}
+
+.hero-section h1 {
+    font-weight: 700;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    color: white !important;
+}
+
+.hero-section .lead {
+    color: rgba(255, 255, 255, 0.9) !important;
+}
+
+/* Cards */
+.card {
+    border: none;
+    background-color: var(--card-bg);
+    color: var(--text-color);
+    box-shadow: 0 0.125rem 0.25rem var(--shadow);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 0.5rem 1rem var(--shadow);
+    transform: translateY(-2px);
+}
+
+.card-img-top {
+    transition: transform 0.3s ease;
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.05);
+}
+
+/* Brand Cards */
+.brand-card {
+    transition: all 0.3s ease;
+    cursor: pointer;
+    background-color: var(--card-bg) !important;
+    color: var(--text-color) !important;
+    border-color: var(--border-color) !important;
+}
+
+.brand-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.5rem 1rem var(--shadow);
+}
+
+.brand-card h6 {
+    color: var(--text-color) !important;
+}
+
+.brand-logo {
+    height: 36px;
+    object-fit: contain;
+}
+
+/* Buttons */
+.btn {
+    font-weight: 500;
+    border-radius: 0.375rem;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+}
+
+.btn-lg {
+    padding: 0.75rem 1.5rem;
+    font-size: 1.1rem;
+}
+
+/* Forms */
+.form-control, .form-select {
+    border-radius: 0.375rem;
+    border: 1px solid var(--border-color);
+    background-color: var(--input-bg);
+    color: var(--text-color);
+    transition: all 0.3s ease;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+    background-color: var(--input-bg);
+    color: var(--text-color);
+}
+
+.form-label {
+    color: var(--text-color);
+}
+
+/* Tables */
+.table {
+    border-radius: 0.375rem;
+    overflow: hidden;
+    color: var(--text-color);
+}
+
+.table thead th {
+    background-color: var(--card-bg);
+    border-bottom: 2px solid var(--border-color);
+    color: var(--text-color);
+    font-weight: 600;
+}
+
+.table tbody td {
+    background-color: var(--card-bg);
+    border-color: var(--border-color);
+    color: var(--text-color);
+}
+
+/* Badges */
+.badge {
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+/* Alerts */
+.alert {
+    border: none;
+    border-radius: 0.5rem;
+    font-weight: 500;
+    color: var(--text-color);
+}
+
+.alert-success {
+    background-color: rgba(25, 135, 84, 0.1);
+    border-left: 4px solid var(--success-color);
+}
+
+.alert-danger {
+    background-color: rgba(220, 53, 69, 0.1);
+    border-left: 4px solid var(--danger-color);
+}
+
+.alert-info {
+    background-color: rgba(13, 202, 240, 0.1);
+    border-left: 4px solid var(--info-color);
+}
+
+.alert-warning {
+    background-color: rgba(255, 193, 7, 0.1);
+    border-left: 4px solid var(--warning-color);
+}
+
+/* Footer */
+footer {
+    margin-top: auto;
+    background-color: var(--navbar-bg) !important;
+    color: var(--text-color) !important;
+}
+
+footer .text-light {
+    color: var(--text-color) !important;
+}
+
+footer h5, footer h6 {
+    color: var(--text-color) !important;
+}
+
+footer a.text-light {
+    color: var(--text-color) !important;
+    transition: color 0.3s ease;
+}
+
+footer a.text-light:hover {
+    color: var(--primary-color) !important;
+}
+
+.social-links a {
+    font-size: 1.2rem;
+    transition: color 0.3s ease;
+    color: var(--text-color);
+}
+
+.social-links a:hover {
+    color: var(--primary-color) !important;
+}
+
+footer hr {
+    border-color: var(--border-color);
+}
+
+/* Dashboard Cards */
+.card.bg-primary,
+.card.bg-success,
+.card.bg-warning,
+.card.bg-info {
+    border: none;
+}
+
+.card.bg-primary .card-body,
+.card.bg-success .card-body,
+.card.bg-warning .card-body,
+.card.bg-info .card-body {
+    padding: 1.5rem;
+}
+
+/* Image Upload Preview */
+.img-thumbnail {
+    border-radius: 0.375rem;
+}
+
+/* Modal */
+.modal-content {
+    border: none;
+    border-radius: 0.5rem;
+    box-shadow: 0 0.5rem 1rem var(--shadow);
+    background-color: var(--card-bg);
+    color: var(--text-color);
+}
+
+.modal-header {
+    border-bottom: 1px solid var(--border-color);
+    border-radius: 0.5rem 0.5rem 0 0;
+    background-color: var(--card-bg);
+    color: var(--text-color);
+}
+
+.modal-body {
+    background-color: var(--card-bg);
+    color: var(--text-color);
+}
+
+.modal-footer {
+    border-top: 1px solid var(--border-color);
+    border-radius: 0 0 0.5rem 0.5rem;
+    background-color: var(--card-bg);
+}
+
+/* Carousel */
+.carousel-control-prev,
+.carousel-control-next {
+    width: 5%;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+}
+
+/* Pagination */
+.pagination .page-link {
+    border-radius: 0.375rem;
+    margin: 0 0.125rem;
+    border: 1px solid var(--border-color);
+    color: var(--primary-color);
+    background-color: var(--card-bg);
+}
+
+.pagination .page-item.active .page-link {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: white;
+}
+
+.pagination .page-link:hover {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: white;
+}
+
+/* Pagination tweaks to avoid overlap */
+.pagination .page-item {
+    margin: 0 2px;
+}
+.pagination .page-item .page-link {
+    position: relative;
+    border-radius: 8px;
+}
+.pagination .page-item.active .page-link {
+    z-index: 2;
+    color: #fff !important;
+    background-color: var(--bs-primary) !important;
+    border-color: var(--bs-primary) !important;
+}
+.pagination .page-link { color: var(--bs-primary); }
+.pagination .page-link:focus { box-shadow: none; }
+@media (max-width: 576px) {
+    .pagination .page-item .page-link { padding: .25rem .5rem; }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-section {
+        min-height: 300px;
+        text-align: center;
+    }
+    
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+    
+    .hero-section .lead {
+        font-size: 1rem;
+    }
+    
+    .btn-group .btn {
+        font-size: 0.875rem;
+        padding: 0.375rem 0.75rem;
+    }
+    
+    .table-responsive {
+        font-size: 0.875rem;
+    }
+    
+    .card-body {
+        padding: 1rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+    
+    .hero-section h1 {
+        font-size: 1.75rem;
+    }
+    
+    .btn-lg {
+        padding: 0.5rem 1rem;
+        font-size: 1rem;
+    }
+    
+    .navbar-brand {
+        font-size: 1.25rem;
+    }
+}
+
+/* Loading Animation */
+.loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(255,255,255,.3);
+    border-radius: 50%;
+    border-top-color: #fff;
+    animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Custom Utilities */
+.text-shadow {
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.border-radius-lg {
+    border-radius: 0.5rem;
+}
+
+.border-radius-xl {
+    border-radius: 1rem;
+}
+
+/* Search Section */
+.py-4.bg-light {
+    background-color: var(--bg-color) !important;
+    color: var(--text-color) !important;
+}
+
+.py-4.bg-light .form-label,
+.py-4.bg-light .text-muted,
+.py-4.bg-light .form-control,
+.py-4.bg-light .form-select,
+.py-4.bg-light .form-control::placeholder,
+.py-4.bg-light .form-select option {
+    color: var(--text-color) !important;
+}
+
+.py-4.bg-light h2 {
+    color: var(--text-color) !important;
+}
+
+/* Car Listings */
+#cars.bg-light {
+    background-color: var(--bg-color) !important;
+    color: var(--text-color) !important;
+}
+
+#cars.bg-light h2,
+#cars.bg-light .text-muted,
+#cars.bg-light .card-text {
+    color: var(--text-color) !important;
+}
+
+#cars.bg-light .text-primary {
+    color: var(--primary-color) !important;
+}
+
+/* New Cars Section Gradient */
+.bg-gradient-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.bg-gradient-primary .text-white-50 {
+    color: rgba(255, 255, 255, 0.8) !important;
+}
+
+/* Print Styles */
+@media print {
+    .navbar,
+    .btn,
+    .modal,
+    footer {
+        display: none !important;
+    }
+    
+    .container {
+        max-width: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+    
+    .card {
+        border: 1px solid #000 !important;
+        box-shadow: none !important;
+    }
+}
+
